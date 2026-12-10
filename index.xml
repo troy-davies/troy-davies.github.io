@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Hello! on troyport.mooo.com</title>
-		<link>http://troyport.mooo.com/</link>
+		<link>http://localhost:1313/</link>
 		<description>Recent content in Hello! on troyport.mooo.com</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -10,14 +10,21 @@
 		
 		
 		
-			<lastBuildDate>Wed, 19 Aug 2026 11:55:52 +0100</lastBuildDate>
+			<lastBuildDate>Thu, 10 Dec 2026 19:43:15 +0000</lastBuildDate>
 		
-			<atom:link href="http://troyport.mooo.com/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Friends</title>
+				<link>http://localhost:1313/posts/friends/</link>
+				<pubDate>Thu, 10 Dec 2026 19:43:15 +0000</pubDate>
+				<guid>http://localhost:1313/posts/friends/</guid>
+				<description>&lt;h1 id=&#34;do-not-read-if-you-are-genetically-related-to-me-or-stabbed-my-back-only-read-if-i-am-a-random-internet-person-or-you-are-currently-friends-with-me&#34;&gt;DO NOT READ IF YOU ARE GENETICALLY RELATED TO ME OR STABBED MY BACK. ONLY READ IF I AM A RANDOM INTERNET PERSON OR YOU ARE CURRENTLY FRIENDS WITH ME.&lt;/h1&gt;&#xA;&lt;h3 id=&#34;if-i-could-tell-someone-starting-secondary-school-one-thing-it-would-be-this&#34;&gt;If I could tell someone starting secondary school one thing, It would be this.&lt;/h3&gt;&#xA;&lt;p&gt;My new friends seem to see me as their friends now.&#xA;It&amp;rsquo;s not all great. Well, they are going through a lot I know. I wish I could just tell them how much I love them all. How much they mean.&#xA;Do they believe in themselves?&#xA;Yesterday, I went home with this odd fealing. I had just spent almost all day with one particular friend (further mentioned as friend1). He is really kind and also interesting. I felt odd though.&#xA;In the last period, I sat next to him. As expected. So did one of my old friends though(further mentioned as friend2). Well, I still consider him my friend. He is a pretty nice guy. He didnt seem to happy with the rest ostracizing me, although also much worse than that was done; which I am unsure if he cared about me for.&#xA;He is still friends with the others&amp;hellip; Why wouldn&amp;rsquo;t he be? So they sat next to Friend1, who for the most part, one I didn&amp;rsquo;t used to talk to.&#xA;Friend1 knows my old friends. So we included them in our card game (yes we are doing exams so lessons don&amp;rsquo;t really mean you must learn). It felt odd. They don&amp;rsquo;t make eye contact with me. They did when they considered me close. They aren&amp;rsquo;t just all the kind who don&amp;rsquo;t make eye contact.&#xA;It&amp;rsquo;s like they know how they made me feel. How they made me anxious and then depressed. How what they did to me was probably the heaviest blow in their power; and how I still have no idea why they did it.&#xA;So it felt odd. It seems they realise that I have made a genuinely great friend, well multiple. The one they know of though. I am not being fake. No. I am not trying to show that I have made a decent friend. Do not take it that way. I am not happy.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>First Post</title>
-				<link>http://troyport.mooo.com/posts/first-post/</link>
+				<link>http://localhost:1313/posts/first-post/</link>
 				<pubDate>Wed, 19 Aug 2026 11:55:52 +0100</pubDate>
-				<guid>http://troyport.mooo.com/posts/first-post/</guid>
+				<guid>http://localhost:1313/posts/first-post/</guid>
 				<description>&lt;h2 id=&#34;first-post&#34;&gt;First post&lt;/h2&gt;&#xA;&lt;p&gt;Just getting this website set up.&lt;/p&gt;&#xA;&lt;p&gt;Thank you to freedns.afraid.org for the web address and dns service.&lt;/p&gt;&#xA;&lt;p&gt;Thank you to hugo for the static site generator.&lt;/p&gt;</description>
 			</item>
 	</channel>

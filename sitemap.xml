@@ -2,17 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://troyport.mooo.com/posts/first-post/</loc>
+    <loc>http://localhost:1313/posts/friends/</loc>
+    <lastmod>2026-12-10T19:43:15+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-10T19:43:15+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-10T19:43:15+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/first-post/</loc>
     <lastmod>2026-08-19T11:55:52+01:00</lastmod>
   </url><url>
-    <loc>http://troyport.mooo.com/</loc>
-    <lastmod>2026-08-19T11:55:52+01:00</lastmod>
+    <loc>http://localhost:1313/categories/</loc>
   </url><url>
-    <loc>http://troyport.mooo.com/posts/</loc>
-    <lastmod>2026-08-19T11:55:52+01:00</lastmod>
-  </url><url>
-    <loc>http://troyport.mooo.com/categories/</loc>
-  </url><url>
-    <loc>http://troyport.mooo.com/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
   </url>
 </urlset>
