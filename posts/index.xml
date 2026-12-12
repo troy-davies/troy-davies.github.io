@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Thu, 10 Dec 2026 19:43:15 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 12 Dec 2026 12:57:24 +0000</lastBuildDate>
 		
 			<atom:link href="http://troyport.mooo.com/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Encryption</title>
+				<link>http://troyport.mooo.com/posts/encryption/</link>
+				<pubDate>Sat, 12 Dec 2026 12:57:24 +0000</pubDate>
+				<guid>http://troyport.mooo.com/posts/encryption/</guid>
+				<description>&lt;h2 id=&#34;it-seems-this-website-now-has-tls-encryption&#34;&gt;It seems this website now has TLS encryption.&lt;/h2&gt;&#xA;&lt;p&gt;Yesterday, I remembered how my web browser did not prompt me for the &amp;ldquo;insecure&amp;rdquo; website to be allowed anyway. When I got home, I checked. Yes! Now my website is encrypted by Let&amp;rsquo;s Encrypt.&#xA;I had tried to allow Github pages to encrypt it before but it just did not work. It seems that this could be something github fixed&amp;hellip; Maybe a DNS issue?&#xA;Anyway, this is great as it gets rid of that annoying prompt. Not that There is much that needs encrypting here anyway, as it is just a static site. The certificate was issued on the 18 of October, so after I archived the old site and made the new git repo for this one. This means it couldn&amp;rsquo;t have been&#xA;a glitch with the specific old repository or an issue somehow fixed by me using the hugo site generator, not sure how it would be anyways.&#xA;I know my website looks relatively boring. Might consider changing the theme. There are some really good hugo theme presets out there. Although, I really also like how many Astro sites look. It seems it is pretty easy to spin one up and they are pretty consistant in design&amp;hellip;&#xA;Not in a &amp;ldquo;same-ey&amp;rdquo; way, seems like more of a standard thing. They don&amp;rsquo;t actually all look the same, they just seem to be easy to make in a certain layout which I think looks pretty good.&#xA;Anyway, that&amp;rsquo;s about it for this one. Hope someone sees this. A friend I know maybe? Or possibly someone I do not know.&#xA;Regardless, hope you are well.&#xA;That&amp;rsquo;s it.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Friends</title>
 				<link>http://troyport.mooo.com/posts/friends/</link>
